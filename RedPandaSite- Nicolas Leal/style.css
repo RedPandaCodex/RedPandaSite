@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Nata+Sans:wght@100..900&display=swap');
+
+body,html{
+    margin: 0;
+    padding: 0;
+    font-family: "Nata Sans", sans-serif;
+}
+main{
+    background-image: url("https://png.pngtree.com/background/20250807/original/pngtree-autumn-background-with-red-and-orange-leaves-on-a-white-an-picture-image_16905857.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover
+}
+h1{
+    color: orangered; /*#ff0000 */ /*rgba(255,0,0, 0.7) */
+    text-align: center;
+}
+
+p{
+    margin-left: 250px;
+    margin-right: 250px;
+}
+
+.text{
+    color: black;
+    opacity: 1;
+    text-align: center;
+    font-size: 14pt;
+}
+
+.cor{
+    color: rgb(255,0,0);
+    font-size: 75pt;
+    background-color: gray;
+    margin: 60px;
+    padding: 60px;
+    border: 20px;
+    border-color: red;
+    border-style: solid;
+    border-radius: 50px;
+}
+
+.figure{
+    border: 20px;
+    border-color: orangered;
+    border-style: solid;
+    width: 500px;
+    height: auto;
+    margin: 20px;
+    box-shadow: 10px 10px 5px rgb(255, 158, 122);
+}
+
+.background_main{
+    background-color: rgb(255, 226, 216, 0.9);
+    background-size: cover;
+    padding: 25px;
+    text-align: center;
+}
+
+.background_header{
+    background-color: rgb(255, 171, 143);
+    background-size: cover;
+    padding: 25px;
+    text-align: center;
+    color: black;
+    font-size: 14pt;
+}
+
+.background_footer{
+    background-color: rgb(255, 173, 143);
+    background-size: cover;
+    padding: 20px;
+    text-align: center;
+    color: black;
+    font-size: 14pt;
+}
